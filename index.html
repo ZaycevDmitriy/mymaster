@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Android-приложение для мастера маникюра: календарь записей, книга клиентов и напоминания о визитах по SMS.">
+  <title>МойМастер — календарь мастера маникюра</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>МойМастер</h1>
+      <p class="lead">Android-приложение для мастера маникюра: календарь записей, книга клиентов и напоминания о визитах по SMS.</p>
+      <p><a href="privacy.html">Политика конфиденциальности</a></p>
+    </div>
+  </header>
+
+  <main class="sheet">
+    <div class="wrap columns">
+      <figure class="day">
+        <div class="hours" role="img" aria-label="Пример дня в календаре: с 9:30 до 11:00 маникюр, завершён; с 11:00 до 12:30 гель-лак, идёт; с 13:00 до 14:00 обед; с 14:00 до 15:30 маникюр, предстоит.">
+          <span class="hour" style="--at: 9">09:00</span>
+          <span class="hour" style="--at: 10">10:00</span>
+          <span class="hour" style="--at: 11">11:00</span>
+          <span class="hour" style="--at: 12">12:00</span>
+          <span class="hour" style="--at: 13">13:00</span>
+          <span class="hour" style="--at: 14">14:00</span>
+          <span class="hour" style="--at: 15">15:00</span>
+          <div class="slot done" style="--from: 9.5; --to: 11"><b>Маникюр</b><span>09:30–11:00, завершён</span></div>
+          <div class="slot now" style="--from: 11; --to: 12.5"><b>Гель-лак</b><span>11:00–12:30, идёт</span></div>
+          <div class="slot rest" style="--from: 13; --to: 14"><b>Обед</b><span>13:00–14:00</span></div>
+          <div class="slot ahead" style="--from: 14; --to: 15.5"><b>Маникюр</b><span>14:00–15:30, предстоит</span></div>
+        </div>
+        <figcaption>Пример дня в календаре, записи вымышлены.</figcaption>
+      </figure>
+
+      <div class="text">
+        <section>
+          <h2>Что делает приложение</h2>
+          <dl>
+            <dt>Календарь</dt>
+            <dd>Показывает записи, перерывы и рабочий график.</dd>
+            <dt>Клиенты</dt>
+            <dd>Хранит имя, телефон, дату рождения, заметку и историю визитов.</dd>
+            <dt>SMS</dt>
+            <dd>Подтверждает запись и напоминает о визите за 24&nbsp;часа и за 2&nbsp;часа. Сообщения уходят с SIM-карты в телефоне мастера.</dd>
+            <dt>Статистика</dt>
+            <dd>Показывает заработок мастера за выбранный период.</dd>
+          </dl>
+        </section>
+
+        <section>
+          <h2>Зачем приложению Google Диск</h2>
+          <p>Записи и клиенты хранятся в телефоне мастера. Если телефон сломается или потеряется, они пропадут вместе с ним. Поэтому приложение сохраняет их зашифрованную копию на Google Диске мастера. Второй телефон мастера читает эту копию и показывает те же записи.</p>
+          <p>Приложение просит у Google одно разрешение: работать с файлами, которые оно создало само. Остальные файлы на Диске ему недоступны. Подключать Диск не обязательно: календарь, клиенты и SMS работают и без него.</p>
+          <p>Какие данные использует приложение и как их удалить, сказано в <a href="privacy.html">политике конфиденциальности</a>.</p>
+        </section>
+
+        <section>
+          <h2>Кому доступно приложение</h2>
+          <p>Приложение в разработке. Оно делается для одного мастера и в магазинах приложений не публикуется.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
